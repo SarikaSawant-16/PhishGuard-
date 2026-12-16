@@ -14,7 +14,7 @@ macOS / Linux:
     pip install -r requirements.txt
     python app.py
 
-
+Open :- http://127.0.0.1:5000/
 
 ## Scoring
 0-29 Safe, 30-59 Suspicious, 60-100 Phishing. Rules are in detector.py.
