@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real vs fake websites | PhishGuard</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main>
+<nav><a href="/">Scanner</a><a href="/learn">Real vs fake</a><a href="/quiz">Quiz</a><a href="/tips">Safety tips</a></nav>
+<h1>Real vs fake websites</h1>
+<p>ExampleBank is a made-up bank. These are pictures of login pages, so nothing can be typed or sent.</p>
+<div class="pair"><article class="mock">
+<h3 class="Safe">Real page</h3>
+<div class="bar">https://www.examplebank.com/login</div>
+<div class="screen"><strong>ExampleBank sign in</strong><span>Email</span><span>Password</span><p>Forgot your password?</p></div>
+<ul><li>The domain is exactly examplebank.com.</li><li>The connection uses HTTPS.</li><li>The message is calm, with no deadline.</li></ul>
+</article><article class="mock">
+<h3 class="Phishing">Phishing page</h3>
+<div class="bar">http://examplebank.verify-account.example/login</div>
+<div class="screen"><strong>ExampleBank sign in</strong><span>Email</span><span>Password</span><p>Your account will be blocked in 10 minutes!</p></div>
+<ul><li>The real domain here is verify-account.example. The bank name is only a subdomain.</li><li>There is no HTTPS.</li><li>Urgency pushes you to act without checking.</li></ul>
+</article></div>
+<h2>How to read a web address</h2>
+<p>Find the part after <b>://</b> and before the next <b>/</b>. Read it from the right: the last names show who owns the site. HTTPS only means the connection is encrypted. A phishing site can use it too.</p>
+</main>
+</body>
+</html>

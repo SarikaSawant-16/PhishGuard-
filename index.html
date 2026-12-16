@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhishGuard</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main>
+<nav><a href="/">Scanner</a><a href="/learn">Real vs fake</a><a href="/quiz">Quiz</a><a href="/tips">Safety tips</a></nav>
+  <h1>PhishGuard</h1>
+  <p>Check a link before you open it.</p>
+  <form id="form">
+    <input id="url" aria-label="URL to check" placeholder="https://example.com/login" maxlength="2048" required autocomplete="off">
+    <button>Scan URL</button>
+  </form>
+  <section id="result" aria-live="polite" hidden></section>
+  <h2>Dashboard</h2>
+  <dl id="stats"></dl>
+  <h2>Scan history</h2>
+  <p><a href="/export.csv">Export all scans as CSV</a></p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>URL</th><th>Verdict</th><th>Score</th><th>Time (UTC)</th></tr></thead>
+      <tbody id="history"></tbody>
+    </table>
+  </div>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

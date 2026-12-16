@@ -1,0 +1,6 @@
+# One domain per line. These are fictional samples for demos.
+# Add real ones from a trusted feed, then restart the app.
+phishing-demo.test
+secure-paypa1.example
+login-verify-bank.example
+free-gift-rewards.example
